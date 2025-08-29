@@ -1,0 +1,35 @@
+Click on the `+Jupyter Notebook+` tab near the top of the lab window.
+This will open your Jupyter Notebook in a new tab.
+
+When presented with a login screen, enter `+redhat+` into the password
+box and click `+Log in+`.
+image:../assets/jupyter-login.png[../assets/jupyter-login]
+
+When you reach the notebook’s main menu, click on the check box to the
+left of `+neural_network.ipynb+`, and then click open. This may open in
+a new tab.
+image:../assets/neural_network_open.png[../assets/neural_network_open]
+
+First, take a look at the Jupyter Notebook. You’ll notice that is
+structured as code surrounded by formatted text, offering context as to
+what the code is doing. Code is usually executed on a cell by cell
+basis, with any printed output appearing below each block.
+
+To run all of the code at once, click on the button pictured below:
+image:../assets/jupyter_play_neural.png[../assets/jupyter_play_neural]
+
+Next, you will be prompted with a dialog box asking whether you wish to
+restart the kernel. Click `+Restart+`.
+image:../assets/jupyter_run_all_neural.png[../assets/jupyter_run_all_neural]
+The kernel will restart and your program will run. This will take about
+five seconds to finish.
+
+Once the program has run, scroll to the bottom of the Jupyter Notebook
+to view the output of the program. Although the numbers will vary, you
+should notice a general trend. The loss is decreasing as the model goes
+through training. This indicates that the accuracy of the model is
+improving. The output should look something like this:
+
+You have now successfully trained a neural network in Red Hat Enterprise
+Linux. This concludes the lab, but feel free to explore further until
+the lab session expires.

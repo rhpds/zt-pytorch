@@ -1,0 +1,45 @@
+First, create a Conda environment for PyTorch called `+torch+`. An
+environment is a way to separate files, packages, and dependencies
+between projects.
+
+[source,bash,run]
+----
+conda create --name torch python=3.9 -y
+----
+
+Then, activate the Conda environment using the following command:
+
+[source,bash,run]
+----
+conda activate torch
+----
+
+Your prompt should reflect `+torch+` as the newly activated Conda
+environment:
+
+Next, we need to install the correct version of pytorch. We will use the
+CPU-only build of Pytorch because we are not using a GPU for ML on this
+system.
+
+[source,bash,run]
+----
+conda install -y -n torch pytorch torchvision torchaudio cpuonly -c pytorch
+----
+
+To verify that PyTorch has been successfully installed into our
+environent, check the path of the `+python3+` executable.
+
+[source,bash,run]
+----
+which python3
+----
+
+Run the following in-line Python code to test that PyTorch is running
+correctly.
+
+[source,bash,run]
+----
+python3 -c "import torch; t1 = torch.tensor([1, 2, 3, 4]); t2 = torch.tensor([5, 6, 7, 8]); print(torch.add(t2, t1))"
+----
+
+The output should look like this:
